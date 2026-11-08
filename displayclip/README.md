@@ -39,3 +39,8 @@ mit F6 rendern und als STL exportieren. Die wichtigsten Parameter:
   das Display drücken, sonst kann er brechen.
 
 Version R4.5
+
+## Lizenz
+
+© Jan Schulz, [CC BY 4.0](../LICENSE). Bitte bei Weitergabe den Namen
+nennen und auf dieses Repository verweisen.
