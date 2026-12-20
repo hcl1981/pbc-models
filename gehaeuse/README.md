@@ -31,7 +31,7 @@ Resetstift 0,2 mm kürzer) sind noch nicht gedruckt. Alle Maße stammen aus dem
 | Lautsprecher | kleines Loch (1,6 mm) |
 | I²C-Buchse (STEMMA QT/Qwiic) | Ecke vorn rechts offen, Stecker von der Seite |
 | USB-C | Öffnung oben, 13 × 7,2 mm |
-| Schiebeschalter BAT/USB | Fenster unten, mit dem Fingernagel zu schieben; eine Zunge des Deckels schließt den Schlitz darunter |
+| Schiebeschalter BAT/USB | Fenster unten in einer flachen Rinne (10 mm breit, 1,0 mm tief, Restwand 0,8 mm), die über die ganze untere Stirnseite läuft, damit der Hebel mit dem Finger erreichbar ist; eine Zunge des Deckels schließt den Schlitz darunter |
 | Reset | Vom Taster bis zum unteren Rand ist die Mulde aufgefüllt, bündig mit der Rückseite, nach oben läuft sie gerundet aus. Darin sitzt eine biegsame Zunge (1 mm) mit Stift auf dem RES-Taster. Hinter der Zunge ist der Deckel nach innen offen. |
 | Batterien | Deckel abnehmen (Kerbe oben rechts an der Fuge zum Aufhebeln) |
 
@@ -48,7 +48,8 @@ Außenmaße: 40,3 × 66,5 × 19,0 mm.
 - Wände, Deckelrücken, Muldenwände und Muldenboden sind 1,8 mm dick, die
   Frontplatte 1,0 mm, damit die Tasten A und B gut erreichbar sind. Dünner sind nur die Stellen
   über den LEDs (0,6 mm), die Lichtkammern (0,8 bis 0,9 mm), der Steg zwischen
-  den Tasten A und B (0,85 mm breit) und die Resetzunge (1 mm, soll federn).
+  den Tasten A und B (0,85 mm breit), die Resetzunge (1 mm, soll federn) und die
+  Stirnwand in der Rinne am Schalter (0,8 mm).
 - Überhänge sind höchstens 45°. Die Mulde druckt sich im Deckel als Brücke.
 
 ## Zusammensetzen
@@ -105,6 +106,7 @@ in Drucklage, `"schale_m"` und `"deckel_m"` in Einbaulage.
 | `zunge_d` | 1,0 mm | Dicke der Resetzunge; dicker = schwerer zu drücken |
 | `reset_abstand` | 1,3 mm | Luft zwischen Stift und RES-Taster |
 | `schalter_luft` | 1,0 mm | Luft zwischen der Zunge im Schalterschlitz und dem Hebel |
+| `schalter_mulde` | 10 × 1,0 mm | Breite und Tiefe der Rinne am Schalter |
 
 ## Lizenz
 

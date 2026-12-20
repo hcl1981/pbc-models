@@ -49,6 +49,7 @@ schlitz  = 0.8;     // Schlitz um die Zunge
 stift_d  = 2.6;     // Stift unter der Zunge
 reset_abstand = 1.3; // Luft zwischen Stift und Taster
 schalter_luft = 1.0; // Luft zwischen Schalterzunge und Hebel
+schalter_mulde = [10, 1.0];  // Rinne über die untere Stirnseite am Schalter: Breite, Tiefe
 anschlag_b = 9.6;    // Breite des Anschlags an der unteren Stirnwand
 
 $fn = 48;
@@ -111,7 +112,17 @@ module fase_loch(w, h, r, f) {
   }
 }
 
-module schale() {
+module schale() difference() { schale_roh(); schalter_rinne(); }
+
+/* Rinne über die ganze untere Stirnseite (Schale und Deckel), damit der Hebel des
+   Schiebeschalters (ca. 0,7 mm versenkt) mit dem Finger erreichbar ist */
+module schalter_rinne() {
+  w = schalter_mulde[0];  t = schalter_mulde[1];
+  R = (w*w/4 + t*t) / (2*t);
+  translate([0, -au_h/2 + t - R, z_tief - 1]) cylinder(r = R, h = z_v - z_tief + 2, $fn = 360);
+}
+
+module schale_roh() {
   union() {
     difference() {
       hull() {
@@ -225,7 +236,9 @@ module reset_flaeche() {
   }
 }
 
-module deckel() {
+module deckel() difference() { deckel_roh(); schalter_rinne(); }
+
+module deckel_roh() {
   union() {
     difference() {
       union() {
