@@ -1,14 +1,20 @@
 # pbc-models
 
-3D-Modelle zum Drucken für den **PicoBoy Color Plus**: Zubehör, Halterungen
-und später auch Gehäuse. Jedes Modell liegt in einem eigenen Ordner, mit
+3D-Modelle zum Drucken für den **PicoBoy Color Plus**: Zubehör, Halterungen,
+ein Gehäuse und eine Box. Jedes Modell liegt in einem eigenen Ordner, mit
 druckfertiger STL-Datei und, wo vorhanden, der Quelle zum Anpassen.
 
 | Modell | Was es ist | Von |
 |---|---|---|
 | [Displayclip](displayclip/) | aufsteckbarer Schutzrahmen für das Display, mit OpenSCAD-Quelle | Jan Schulz |
+| [Gehäuse](gehaeuse/) | zweiteiliges Gehäuse ohne Schrauben, dazu fünf Joystickkappen, mit OpenSCAD-Quelle | Jan Schulz |
+| [Box](box/) | einfache Box mit Stülpdeckel, mit OpenSCAD-Quelle | Jan Schulz |
 
 [![Displayclip, von oben und von unten](displayclip/vorschau.png)](displayclip/)
+
+[![Gehäuse von vorn, von hinten und von innen](gehaeuse/vorschau.png)](gehaeuse/)
+
+[![Box und Deckel](box/vorschau.png)](box/)
 
 ## Mitmachen
 
