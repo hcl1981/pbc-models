@@ -125,6 +125,22 @@ Farbteile kommen aus [`joystickkappe_farbig.scad`](joystickkappe_farbig.scad).
 
 ![Die fünf Kappen in Farbe](joystickkappe/vorschau_farbig.png)
 
+### Hülse, flache Kappe und Abdeckscheibe
+
+Drei einfarbige Teile mit ganz glatter Oberseite. Sie werden kopfüber gedruckt, so wie
+die Dateien liegen: Die Oberseite liegt auf dem Druckbett und bekommt dessen Struktur,
+auf einer strukturierten Platte wird sie rutschfest. Das Vierkantloch (2,51 mm) ist dabei
+nach oben offen, es gibt keine Brücken und keine Stützen.
+
+- [`kappe_huelse.stl`](joystickkappe/kappe_huelse.stl) (Quelle `joystickkappe_huelse.scad`):
+  schlanker runder Überzug über den Stößel, 6 mm Durchmesser, 5,45 mm lang.
+- [`kappe_flach.stl`](joystickkappe/kappe_flach.stl) (Quelle `joystickkappe_flach.scad`):
+  runde Scheibe mit 10 mm Durchmesser, nur 3 mm hoch, sitzt oben auf dem Stößel.
+- [`platte_joystick.stl`](joystickkappe/platte_joystick.stl) (Quelle `joystickplatte.scad`):
+  runde Abdeckscheibe, 17 mm Durchmesser, 0,8 mm dick, mit Loch (4,6 mm). Sie wird vor
+  der Kappe über den Stößel gelegt, liegt lose auf der Front und verdeckt die Öffnung der
+  Schale in jeder Drehlage. Unter der Hülse bleiben mit Scheibe 0,7 mm Luft zum Kippen.
+
 ## Anpassen
 
 `gehaeuse.scad` in OpenSCAD öffnen, die Werte oben in der Datei ändern, mit F6
