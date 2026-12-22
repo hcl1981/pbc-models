@@ -20,6 +20,7 @@ Resetstift 0,2 mm kürzer) sind noch nicht gedruckt. Alle Maße stammen aus dem
 | [`schale.stl`](schale.stl) | Schale, schon in Drucklage (Front auf dem Bett) |
 | [`deckel.stl`](deckel.stl) | Deckel, schon in Drucklage (Rückseite auf dem Bett) |
 | [`gehaeuse.scad`](gehaeuse.scad) | Quelle für [OpenSCAD](https://openscad.org/), alle Maße als Parameter |
+| [`gehaeuse_streifen.3mf`](gehaeuse_streifen.3mf) | Gehäuse mit vier bunten Streifen auf der Front, Projekt für Bambu Studio, siehe unten |
 | [`joystickkappe.scad`](joystickkappe.scad) | Joystickkappe in fünf Formen, siehe unten; STL-Dateien in [`joystickkappe/`](joystickkappe/) |
 
 ## Was wo ist
@@ -63,6 +64,25 @@ Außenmaße: 40,3 × 66,5 × 19,0 mm.
 
 Am USB-C-Anschluss passen Kabel mit schlankem Stecker; er muss knapp 4 mm tief ins
 Gehäuse reichen.
+
+## Bunt mit Streifen
+
+![Die Front mit vier schrägen Streifen in Türkis, Magenta, Orange und Hellgrün](vorschau_streifen.png)
+
+[`gehaeuse_streifen.3mf`](gehaeuse_streifen.3mf) ist dasselbe Gehäuse für den
+Mehrfarbdruck (Projekt für Bambu Studio, Schale und Deckel auf einer Platte): Vier
+Streifen laufen schräg über die Front, von den Tasten A und B nach oben links, jeder
+3 mm breit mit 1,5 mm Abstand.
+
+- Fünf Farben: Jade-Weiß (Platz 1), Türkis (2), Magenta (3), Kürbis-Orange (4) und
+  Hellgrün (5).
+- Die Farbe liegt nur in den ersten beiden Schichten der Front (0,45 mm bei 0,2 mm
+  Schichthöhe). Alles darüber, die Seiten und der Deckel sind weiß.
+- Die Streifen laufen auch über die obere der drei LEDs und über die RGB-LED. Beide
+  leuchten dort schwächer und türkis getönt.
+- Quelle ist [`gehaeuse_streifen.scad`](gehaeuse_streifen.scad) (Breite, Abstand,
+  Winkel und Tiefe als Parameter). Aus den Farbteilen baut
+  `werkzeuge/baue_3mf.py` mit dem Plan `werkzeuge/plan_streifen.json` das Projekt.
 
 ## Joystickkappe
 

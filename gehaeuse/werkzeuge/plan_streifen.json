@@ -1,0 +1,14 @@
+{
+ "titel": "Gehäuse mit Streifen für den PicoBoy Color Plus",
+ "platte": "Gehäuse mit Streifen",
+ "objekte": [
+  {"name": "Schale", "lage": [100, 128], "teile": [
+    ["schale_weiss", "Schale Jade-Weiß", 1],
+    ["streifen_0", "Streifen 1 Türkis", 2],
+    ["streifen_1", "Streifen 2 Magenta", 3],
+    ["streifen_2", "Streifen 3 Kürbis-Orange", 4],
+    ["streifen_3", "Streifen 4 Hellgrün", 5]]},
+  {"name": "Deckel", "lage": [156, 128], "teile": [
+    ["deckel", "Deckel Jade-Weiß", 1]]}
+ ]
+}
