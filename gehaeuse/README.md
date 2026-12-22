@@ -105,6 +105,10 @@ Fünf Kappen zum Aufstecken auf den Joystick, passend zum Gehäuse:
   bei einem zweiten Drucker zu eng. Druckt dein Drucker anders, findest du mit der Lochplatte
   ([`lochplatte.stl`](joystickkappe/lochplatte.stl), Quelle `lochplatte.scad`, zehn Löcher von 2,46 bis
   2,55 mm, die Zahl daneben ist der Nachkommaanteil) die richtige Weite.
+- Zwischen der runden Senkung und dem Vierkantloch liegen zwei Brückenschichten
+  (erst ein Schlitz, dann das Quadrat, beide 0,3 mm weiter als das Loch), damit der
+  Eingang des Lochs nicht durchsackt und enger wird als auf der Lochplatte. Gedacht
+  für 0,16 mm Schichthöhe (Parameter `schicht`).
 - Die Kappe greift nur oben auf dem Vierkant, darunter ist eine Senkung, und sie
   schwebt etwa 1,5 mm über der Front (Parameter `luft`).
 

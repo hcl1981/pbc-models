@@ -52,8 +52,19 @@ module mulde(z, d, t) {
   translate([0, 0, z + rk]) sphere(r = rk, $fn = 180);
 }
 
+/* Der Übergang von der runden Senkung zum Vierkantloch hing bisher frei in der Luft: Die
+   erste Schicht des Vierkants wurde ohne Auflage gedruckt, sackte durch und machte den
+   Eingang enger als das Loch der Lochplatte. Jetzt wird er in zwei Schichten überbrückt:
+   erst zwei gerade Brücken quer über die Senkung (ein Schlitz), dann die beiden anderen
+   Seiten darauf. Beide Schichten sind etwas weiter (einlauf), als Einführhilfe. */
+schicht = 0.16;        // Schichthöhe beim Druck (passt auch, wenn die erste Schicht 0,2 hat)
+einlauf = 0.3;         // um so viel sind die beiden Brückenschichten weiter als das Loch
 module loecher() {
-  translate([0, 0, loch_unten]) linear_extrude(vk_tief) square(weite, center = true);
+  we = weite + einlauf;
+  translate([0, 0, loch_unten + 2*schicht]) linear_extrude(vk_tief - 2*schicht) square(weite, center = true);
+  translate([0, 0, loch_unten + schicht - 0.01]) linear_extrude(schicht + 0.02) square(we, center = true);
+  translate([0, 0, loch_unten - 0.01]) linear_extrude(schicht + 0.01)
+    intersection() { square([we, senk_d + 1], center = true); circle(d = senk_d); }
   translate([0, 0, -0.01]) cylinder(d = senk_d, h = loch_unten + 0.02);
 }
 

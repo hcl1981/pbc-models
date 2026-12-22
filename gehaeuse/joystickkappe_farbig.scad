@@ -18,7 +18,7 @@ use <joystickkappe.scad>
 form = "kissen";
 teil = 0;
 function stufen(n) = (n == "rund" || n == "kuppel") ? [0.25, 0.5, 0.75] : [1/3, 2/3];
-oben_t = 0.8;      // Dicke der bunten Oberseite (4 Schichten à 0,2 mm)
+oben_t = 0.8;      // Dicke der bunten Oberseite (5 Schichten à 0,16 mm oder 4 à 0,2 mm)
 weiss_bis = 4.85;  // darunter bleibt alles weiß: Decke des Vierkantlochs (4,65) + 1 Schicht
 $fn = 96;
 
