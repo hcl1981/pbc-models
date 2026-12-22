@@ -80,13 +80,30 @@ Fünf Kappen zum Aufstecken auf den Joystick, passend zum Gehäuse:
 | [`kappe_satz.stl`](joystickkappe/kappe_satz.stl) | alle fünf auf einer Platte |
 
 - Drucken mit der Oberseite nach oben, ohne Stützen. Das Loch wird nur überbrückt.
-- Der Stößel ist laut Datenblatt ein Vierkant von 2,54 mm. Gedruckt passt ein
-  Loch von **2,50 mm** (Parameter `weite` in `joystickkappe.scad`). Druckt dein
-  Drucker anders, findest du mit der Lochplatte
+- Der Stößel ist laut Datenblatt ein Vierkant von 2,54 mm. Die Kappen haben ein
+  Loch von **2,51 mm** (Parameter `weite` in `joystickkappe.scad`); 2,50 mm war
+  bei einem zweiten Drucker zu eng. Druckt dein Drucker anders, findest du mit der Lochplatte
   ([`lochplatte.stl`](joystickkappe/lochplatte.stl), Quelle `lochplatte.scad`, zehn Löcher von 2,46 bis
   2,55 mm, die Zahl daneben ist der Nachkommaanteil) die richtige Weite.
 - Die Kappe greift nur oben auf dem Vierkant, darunter ist eine Senkung, und sie
   schwebt etwa 1,5 mm über der Front (Parameter `luft`).
+
+### Bunt
+
+[`joystickkappe_farbig.3mf`](joystickkappe_farbig.3mf) ist ein fertiges Bambu-Studio-Projekt
+für den Bambu Lab P3C mit allen fünf Kappen in fünf Farben, jede viermal (20 Kappen auf einer Platte). Der Kern ist Jade-Weiß, bunt
+sind nur die obersten 0,8 mm und der Außenrand: Die Oberseite zeigt ineinanderliegende
+Ringe in der Form der Kappe, vier bei den beiden runden Kappen und drei bei Kissen, Kreuz
+und Pfeile, in Kürbis-Orange, Magenta, Türkis und Hellgrün, bei jeder Kappe in anderer
+Auswahl und Reihenfolge; der äußere Ring läuft als Rand bis nach unten. Bei der Kappe
+„Pfeile“ sind die vier Pfeile hier nicht vertieft, sondern eine eigene Farbe (Magenta),
+bündig mit der Oberseite. Die Brücken
+über dem Loch liegen im weißen Kern und werden ohne Farbwechsel gedruckt.
+Systemprofile „Bambu PLA Basic @BBL P3C“ (Plätze 1–5: Jade-Weiß, Türkis, Magenta,
+Kürbis-Orange, Hellgrün), eine Düse je Farbe, keine Spülmengen, keine Stützen. Die
+Farbteile kommen aus [`joystickkappe_farbig.scad`](joystickkappe_farbig.scad).
+
+![Die fünf Kappen in Farbe](joystickkappe/vorschau_farbig.png)
 
 ## Anpassen
 

@@ -1,0 +1,646 @@
+{
+ "titel": "Joystickkappen für den PicoBoy Color Plus",
+ "platte": "Joystickkappen",
+ "objekte": [
+  {
+   "name": "Kappe Kissen 1",
+   "lage": [
+    100,
+    107
+   ],
+   "teile": [
+    [
+     "kissen_4",
+     "Kissen Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kissen_0",
+     "Kissen Ring innen Kürbis-Orange",
+     4
+    ],
+    [
+     "kissen_1",
+     "Kissen Ring 2 Magenta",
+     3
+    ],
+    [
+     "kissen_3",
+     "Kissen Rand Hellgrün",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Rund 1",
+   "lage": [
+    114,
+    107
+   ],
+   "teile": [
+    [
+     "rund_4",
+     "Rund Kern Jade-Weiß",
+     1
+    ],
+    [
+     "rund_0",
+     "Rund Ring innen Magenta",
+     3
+    ],
+    [
+     "rund_1",
+     "Rund Ring 2 Türkis",
+     2
+    ],
+    [
+     "rund_2",
+     "Rund Ring 3 Hellgrün",
+     5
+    ],
+    [
+     "rund_3",
+     "Rund Rand Kürbis-Orange",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kreuz 1",
+   "lage": [
+    128,
+    107
+   ],
+   "teile": [
+    [
+     "kreuz_4",
+     "Kreuz Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kreuz_0",
+     "Kreuz Ring innen Türkis",
+     2
+    ],
+    [
+     "kreuz_1",
+     "Kreuz Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kreuz_3",
+     "Kreuz Rand Magenta",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kuppel 1",
+   "lage": [
+    142,
+    107
+   ],
+   "teile": [
+    [
+     "kuppel_4",
+     "Kuppel Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kuppel_0",
+     "Kuppel Ring innen Hellgrün",
+     5
+    ],
+    [
+     "kuppel_1",
+     "Kuppel Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kuppel_2",
+     "Kuppel Ring 3 Magenta",
+     3
+    ],
+    [
+     "kuppel_3",
+     "Kuppel Rand Türkis",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Pfeile 1",
+   "lage": [
+    156,
+    107
+   ],
+   "teile": [
+    [
+     "pfeile_4",
+     "Pfeile Kern Jade-Weiß",
+     1
+    ],
+    [
+     "pfeile_0",
+     "Pfeile Ring innen Hellgrün",
+     5
+    ],
+    [
+     "pfeile_1",
+     "Pfeile Ring 2 Türkis",
+     2
+    ],
+    [
+     "pfeile_3",
+     "Pfeile Rand Kürbis-Orange",
+     4
+    ],
+    [
+     "pfeile_5",
+     "Pfeile Pfeile Magenta",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kissen 2",
+   "lage": [
+    100,
+    121
+   ],
+   "teile": [
+    [
+     "kissen_4",
+     "Kissen Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kissen_0",
+     "Kissen Ring innen Kürbis-Orange",
+     4
+    ],
+    [
+     "kissen_1",
+     "Kissen Ring 2 Magenta",
+     3
+    ],
+    [
+     "kissen_3",
+     "Kissen Rand Hellgrün",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Rund 2",
+   "lage": [
+    114,
+    121
+   ],
+   "teile": [
+    [
+     "rund_4",
+     "Rund Kern Jade-Weiß",
+     1
+    ],
+    [
+     "rund_0",
+     "Rund Ring innen Magenta",
+     3
+    ],
+    [
+     "rund_1",
+     "Rund Ring 2 Türkis",
+     2
+    ],
+    [
+     "rund_2",
+     "Rund Ring 3 Hellgrün",
+     5
+    ],
+    [
+     "rund_3",
+     "Rund Rand Kürbis-Orange",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kreuz 2",
+   "lage": [
+    128,
+    121
+   ],
+   "teile": [
+    [
+     "kreuz_4",
+     "Kreuz Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kreuz_0",
+     "Kreuz Ring innen Türkis",
+     2
+    ],
+    [
+     "kreuz_1",
+     "Kreuz Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kreuz_3",
+     "Kreuz Rand Magenta",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kuppel 2",
+   "lage": [
+    142,
+    121
+   ],
+   "teile": [
+    [
+     "kuppel_4",
+     "Kuppel Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kuppel_0",
+     "Kuppel Ring innen Hellgrün",
+     5
+    ],
+    [
+     "kuppel_1",
+     "Kuppel Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kuppel_2",
+     "Kuppel Ring 3 Magenta",
+     3
+    ],
+    [
+     "kuppel_3",
+     "Kuppel Rand Türkis",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Pfeile 2",
+   "lage": [
+    156,
+    121
+   ],
+   "teile": [
+    [
+     "pfeile_4",
+     "Pfeile Kern Jade-Weiß",
+     1
+    ],
+    [
+     "pfeile_0",
+     "Pfeile Ring innen Hellgrün",
+     5
+    ],
+    [
+     "pfeile_1",
+     "Pfeile Ring 2 Türkis",
+     2
+    ],
+    [
+     "pfeile_3",
+     "Pfeile Rand Kürbis-Orange",
+     4
+    ],
+    [
+     "pfeile_5",
+     "Pfeile Pfeile Magenta",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kissen 3",
+   "lage": [
+    100,
+    135
+   ],
+   "teile": [
+    [
+     "kissen_4",
+     "Kissen Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kissen_0",
+     "Kissen Ring innen Kürbis-Orange",
+     4
+    ],
+    [
+     "kissen_1",
+     "Kissen Ring 2 Magenta",
+     3
+    ],
+    [
+     "kissen_3",
+     "Kissen Rand Hellgrün",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Rund 3",
+   "lage": [
+    114,
+    135
+   ],
+   "teile": [
+    [
+     "rund_4",
+     "Rund Kern Jade-Weiß",
+     1
+    ],
+    [
+     "rund_0",
+     "Rund Ring innen Magenta",
+     3
+    ],
+    [
+     "rund_1",
+     "Rund Ring 2 Türkis",
+     2
+    ],
+    [
+     "rund_2",
+     "Rund Ring 3 Hellgrün",
+     5
+    ],
+    [
+     "rund_3",
+     "Rund Rand Kürbis-Orange",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kreuz 3",
+   "lage": [
+    128,
+    135
+   ],
+   "teile": [
+    [
+     "kreuz_4",
+     "Kreuz Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kreuz_0",
+     "Kreuz Ring innen Türkis",
+     2
+    ],
+    [
+     "kreuz_1",
+     "Kreuz Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kreuz_3",
+     "Kreuz Rand Magenta",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kuppel 3",
+   "lage": [
+    142,
+    135
+   ],
+   "teile": [
+    [
+     "kuppel_4",
+     "Kuppel Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kuppel_0",
+     "Kuppel Ring innen Hellgrün",
+     5
+    ],
+    [
+     "kuppel_1",
+     "Kuppel Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kuppel_2",
+     "Kuppel Ring 3 Magenta",
+     3
+    ],
+    [
+     "kuppel_3",
+     "Kuppel Rand Türkis",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Pfeile 3",
+   "lage": [
+    156,
+    135
+   ],
+   "teile": [
+    [
+     "pfeile_4",
+     "Pfeile Kern Jade-Weiß",
+     1
+    ],
+    [
+     "pfeile_0",
+     "Pfeile Ring innen Hellgrün",
+     5
+    ],
+    [
+     "pfeile_1",
+     "Pfeile Ring 2 Türkis",
+     2
+    ],
+    [
+     "pfeile_3",
+     "Pfeile Rand Kürbis-Orange",
+     4
+    ],
+    [
+     "pfeile_5",
+     "Pfeile Pfeile Magenta",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kissen 4",
+   "lage": [
+    100,
+    149
+   ],
+   "teile": [
+    [
+     "kissen_4",
+     "Kissen Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kissen_0",
+     "Kissen Ring innen Kürbis-Orange",
+     4
+    ],
+    [
+     "kissen_1",
+     "Kissen Ring 2 Magenta",
+     3
+    ],
+    [
+     "kissen_3",
+     "Kissen Rand Hellgrün",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Rund 4",
+   "lage": [
+    114,
+    149
+   ],
+   "teile": [
+    [
+     "rund_4",
+     "Rund Kern Jade-Weiß",
+     1
+    ],
+    [
+     "rund_0",
+     "Rund Ring innen Magenta",
+     3
+    ],
+    [
+     "rund_1",
+     "Rund Ring 2 Türkis",
+     2
+    ],
+    [
+     "rund_2",
+     "Rund Ring 3 Hellgrün",
+     5
+    ],
+    [
+     "rund_3",
+     "Rund Rand Kürbis-Orange",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kreuz 4",
+   "lage": [
+    128,
+    149
+   ],
+   "teile": [
+    [
+     "kreuz_4",
+     "Kreuz Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kreuz_0",
+     "Kreuz Ring innen Türkis",
+     2
+    ],
+    [
+     "kreuz_1",
+     "Kreuz Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kreuz_3",
+     "Kreuz Rand Magenta",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Kuppel 4",
+   "lage": [
+    142,
+    149
+   ],
+   "teile": [
+    [
+     "kuppel_4",
+     "Kuppel Kern Jade-Weiß",
+     1
+    ],
+    [
+     "kuppel_0",
+     "Kuppel Ring innen Hellgrün",
+     5
+    ],
+    [
+     "kuppel_1",
+     "Kuppel Ring 2 Kürbis-Orange",
+     4
+    ],
+    [
+     "kuppel_2",
+     "Kuppel Ring 3 Magenta",
+     3
+    ],
+    [
+     "kuppel_3",
+     "Kuppel Rand Türkis",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Kappe Pfeile 4",
+   "lage": [
+    156,
+    149
+   ],
+   "teile": [
+    [
+     "pfeile_4",
+     "Pfeile Kern Jade-Weiß",
+     1
+    ],
+    [
+     "pfeile_0",
+     "Pfeile Ring innen Hellgrün",
+     5
+    ],
+    [
+     "pfeile_1",
+     "Pfeile Ring 2 Türkis",
+     2
+    ],
+    [
+     "pfeile_3",
+     "Pfeile Rand Kürbis-Orange",
+     4
+    ],
+    [
+     "pfeile_5",
+     "Pfeile Pfeile Magenta",
+     3
+    ]
+   ]
+  }
+ ]
+}

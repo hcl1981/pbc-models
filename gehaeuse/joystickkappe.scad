@@ -4,14 +4,14 @@
    werden nur überbrückt.
 
    Stößel laut Datenblatt: Vierkant 2,54 mm, 2 mm hoch. Auf der Lochplatte passt
-   2,50 mm (joystickkappe/lochplatte.scad).
+   2,50 mm nur bei manchem Drucker, daher 2,51 mm (joystickkappe/lochplatte.scad).
    Unter dem Vierkantloch liegt eine runde Senkung (Ø 4,4), damit Schaft und Sockel
    des Schalters frei bleiben. Die Kappe greift nur oben auf dem Vierkant.
 
    form = "kissen" | "rund" | "kreuz" | "kuppel" | "pfeile" | "satz"
 */
 form  = "satz";
-weite = 2.50;          // Lochweite (Lochplatte: 2,50 passt)
+weite = 2.51;          // Lochweite (Lochplatte: 2,50 passt knapp, je nach Drucker zu eng)
 
 $fn = 96;
 
